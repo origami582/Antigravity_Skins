@@ -17,6 +17,10 @@ path = "src/main.rs"
 name = "shittim-daemon"
 path = "src/bin/daemon.rs"
 
+[[bin]]
+name = "Antigravity_Arona"
+path = "src/bin/antigravity_arona.rs"
+
 [dependencies]
 base64 = "0.22"
 serde = { version = "1", features = ["derive"] }
