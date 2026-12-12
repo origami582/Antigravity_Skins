@@ -1,0 +1,9 @@
+/target
+/dist
+daemon.pid
+daemon.log
+theme_config.json
+themes/user_media/*
+!themes/user_media/.gitkeep
+*.exe
+tools/yt-dlp.exe

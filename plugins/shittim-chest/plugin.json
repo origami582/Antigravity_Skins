@@ -1,0 +1,14 @@
+{
+  "name": "shittim-chest",
+  "displayName": "Shittim Chest (Arona)",
+  "description": "Blue Archive Shittim Chest right-side companion desk featuring interactive Arona, Bond & Dessert system, and Campaign-style Gemini model launcher. Automatically hides the floating Arona overlay while open.",
+  "logo": "assets/logo.svg",
+  "version": "1.0.0",
+  "author": {
+    "name": "Origami Sensei"
+  },
+  "suggestedPrompts": [
+    "Open Shittim Chest (Arona)",
+    "Switch model from Shittim Chest"
+  ]
+}

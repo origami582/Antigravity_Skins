@@ -1,0 +1,39 @@
+[package]
+name = "shittim-skin"
+version = "1.0.0"
+edition = "2021"
+description = "Blue Archive Shittim Chest custom skin engine, Campaign Model Picker, and Arona Companion daemon for Google Antigravity"
+license = "MIT"
+
+[lib]
+name = "shittim_skin"
+path = "src/lib.rs"
+
+[[bin]]
+name = "shittim-skin"
+path = "src/main.rs"
+
+[[bin]]
+name = "shittim-daemon"
+path = "src/bin/daemon.rs"
+
+[dependencies]
+base64 = "0.22"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_System_Console",
+    "Win32_System_Memory",
+    "Win32_System_ProcessStatus",
+    "Win32_System_Threading",
+] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

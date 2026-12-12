@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Shittim Chest — Arona Companion</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="desk">
+    <div class="bg-classroom" aria-hidden="true"></div>
+    <div class="bg-diagonal" aria-hidden="true"></div>
+    <div class="watermark" aria-hidden="true">ARONA</div>
+
+    <!-- Top Blue Archive Header -->
+    <header class="topbar">
+      <div class="sensei-badge">
+        <span class="lv">Lv.99</span>
+        <span class="name">ORIGAMI SENSEI</span>
+      </div>
+      <div class="bond-badge" title="Arona Bond Level">
+        <span>💙 Bond</span>
+        <b id="bond-count">100</b>
+      </div>
+    </header>
+
+    <!-- Main Arona Character Card Stage (Image 4 Inspiration!) -->
+    <section class="hero-stage">
+      <div class="quote-col">
+        <div class="char-name-pill"><span>아로나 • ARONA</span></div>
+        <blockquote class="arona-quote" id="arona-quote">
+          “Origami เซนเซ! ได้เวลาลุยงานกันแล้วค่ะ! อโรนาจะคอยช่วยอยู่ข้างๆ จากใน Shittim Chest เสมอเลยนะคะ~”
+        </blockquote>
+        <div class="sync-status" id="sync-status">● เชื่อมต่อ Shittim Daemon แล้ว (ซ่อน Overlay อัตโนมัติ)</div>
+      </div>
+
+      <div class="portrait-col">
+        <button type="button" class="arona-btn" id="arona-click" aria-label="Headpat Arona">
+          <div class="halo-glow"></div>
+          <img class="arona-sprite" id="arona-img" src="./assets/arona-full.png" alt="Arona" draggable="false" />
+        </button>
+      </div>
+
+      <!-- 4 Expression Cards on the Right (Image 4 Style!) -->
+      <aside class="expr-rail" aria-label="Arona Expressions">
+        <button type="button" class="expr-card active" data-mood="happy" title="ร่าเริง">
+          <span class="expr-face">＞＜</span>
+          <span class="expr-lbl">ร่าเริง</span>
+        </button>
+        <button type="button" class="expr-card" data-mood="pout" title="งอแงขอขนม">
+          <span class="expr-face">・ε・</span>
+          <span class="expr-lbl">งอแง</span>
+        </button>
+        <button type="button" class="expr-card" data-mood="blush" title="เขิน~">
+          <span class="expr-face">///</span>
+          <span class="expr-lbl">เขิน~</span>
+        </button>
+        <button type="button" class="expr-card" data-mood="sparkle" title="ตาเป็นประกาย">
+          <span class="expr-face">✦</span>
+          <span class="expr-lbl">วิบวับ</span>
+        </button>
+      </aside>
+    </section>
+
+    <!-- Interactive Dessert & Care Actions -->
+    <section class="care-bar">
+      <button type="button" class="skew-btn primary" id="btn-pat"><span>👋 ลูบหัว (+5)</span></button>
+      <button type="button" class="skew-btn pink" id="btn-pudding"><span>🍮 ป้อนพุดดิ้ง (+10)</span></button>
+      <button type="button" class="skew-btn gold" id="btn-cake"><span>🍰 เค้กสตรอว์เบอร์รี (+15)</span></button>
+    </section>
+
+    <!-- Live Model Roster (Compact Campaign Cards) -->
+    <section class="models-sec">
+      <div class="sec-head">
+        <h2>SHITTIM MODEL ROSTER</h2>
+        <button type="button" class="mini-refresh" id="btn-refresh">↻ รีเฟรช</button>
+      </div>
+      <div class="model-grid" id="model-grid">
+        <div class="model-empty">กำลังโหลดรายชื่อโมเดลจาก Antigravity...</div>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
